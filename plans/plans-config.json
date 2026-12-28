@@ -2,5 +2,12 @@
   "schemaVersion": 1,
   "worktreeRoot": "/Users/esteban/.worktrees",
   "worktreeRepoName": "mcp-wrapper",
-  "namespaces": {}
+  "namespaces": {
+    "product": "Commercial products, packaging and cross-cutting customer journeys",
+    "runtime": "Private skill execution and model integrations",
+    "mcp": "Assistant connections and MCP tool delivery",
+    "access": "Customer identity, access grants and usage limits",
+    "billing": "Subscriptions, payments and renewals",
+    "portal": "Creator and customer web interfaces"
+  }
 }
