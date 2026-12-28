@@ -1,4 +1,8 @@
 {
   "schemaVersion": 1,
-  "namespaces": {}
+  "namespaces": {
+    "product": [
+      "5vtqxy3a"
+    ]
+  }
 }
